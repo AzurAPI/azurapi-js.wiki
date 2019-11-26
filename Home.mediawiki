@@ -1,6 +1,6 @@
-Welcome to the azur-json wiki! 
+Welcome to AzurAPI for JavaScript Developers
 
-We are the Open Source Community for Azur Lane Library.
+We are the Open Source Community for the Azur Lane Library.
 
 <h2>JavaScript Development</h2>
 
