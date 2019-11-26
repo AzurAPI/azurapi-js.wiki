@@ -1,0 +1,19 @@
+Welcome to the azur-json wiki! 
+
+We are the Open Source Community for Azur Lane Library.
+
+<h2>Instructions for JavaScript Developers</h2>
+
+<h3>Importing Library</h3>
+```js
+import azurJson from 'azur-json'
+// or const azurJson = require('azur-json')
+
+console.log(azurJson.ships.getShip('z23'))
+// or console.log(azurJson.getShip('z23'))
+// => { ... }
+
+import { getShip, getShipByName } from 'azur-json'
+console.log(getShipByName('z23'))
+// => { ... }
+```
