@@ -1,0 +1,10 @@
+There are multiple ways to access the API, we will be explaining them individually as we progress.
+
+<h2>Getting by Name</h2>
+
+<h2>Getting by Languages</h2>
+
+<h2>Getting by ID</h2>
+
+<h2>Getting by Faction/Nation</h2>
+
