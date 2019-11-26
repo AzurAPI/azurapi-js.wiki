@@ -2,7 +2,7 @@ Welcome to the azur-json wiki!
 
 We are the Open Source Community for Azur Lane Library.
 
-<h2>Instructions for JavaScript Developers</h2>
+<h2>JavaScript Development</h2>
 
 <h3>Importing Library</h3>
 ```js
