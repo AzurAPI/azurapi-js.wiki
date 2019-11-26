@@ -1,11 +1,9 @@
-Welcome to AzurAPI for JavaScript Developers
-
-We are the Open Source Community for the Azur Lane Library.
-
 <h2>JavaScript Development</h2>
-
+Welcome to AzurAPI for JavaScript Developers
 <h3>Importing Library</h3>
+Our libraries are made to be fully modular in Javascript, so developers are given the choice to do a full import or a partial Import of the library. In general, this is our recommended way of importing our library
 ```js
 import azurJson from 'azur-json'
 // or const azurJson = require('azur-json')
 ```
+Do look through the wiki to understand how we manage our library so that we can better optimise our full advantage of our codes
