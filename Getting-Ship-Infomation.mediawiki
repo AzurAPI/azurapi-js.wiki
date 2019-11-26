@@ -1,7 +1,17 @@
 There are multiple ways to access the API, we will be explaining them individually as we progress.
-
+```js
+import azurJson from 'azur-json'
+```
 <h2>Getting by Name</h2>
-
+<h3>Method: Full Function Import</h3>
+```js
+azurJson.ships.getShip('z23')
+```
+<h3>Method: Partial Function Import</h3>
+```js
+import { getShipByName } from 'azur-json'
+console.log(getShipByName('z23'))
+```
 <h2>Getting by Languages</h2>
 
 <h2>Getting by ID</h2>
