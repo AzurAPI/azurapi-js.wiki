@@ -1,7 +1,5 @@
-There are multiple ways to access the API, we will be explaining them individually as we progress.
-```js
-import azurJson from 'azur-json'
-```
+This page summarises the method to collect the ship information.<br>
+We have diversified it to getting by Name, Name in Another Language and By ID
 <h2>Getting by Name</h2>
 <h3>Method: Full Function Import</h3>
 ```js
@@ -13,6 +11,12 @@ import { getShipByName } from 'azur-json'
 console.log(getShipByName('z23'))
 ```
 <h2>Getting by Languages</h2>
+<h3>Method: Full Function Import</h3>
+```js
+azurJson.ships.getShip('z23')
+```
+<h3>Method: Partial Function Import</h3>
+This Table allows you to configure as and when need for you to import the function
 {| class="wikitable"
 ! Language
 ! Method in JS
@@ -29,13 +33,8 @@ console.log(getShipByName('z23'))
 | Korean
 | getAllShipsByKoreanName
 |}
-<h3>Method: Full Function Import</h3>
 ```js
-azurJson.ships.getShip('z23')
-```
-<h3>Method: Partial Function Import</h3>
-```js
-import { getShipByName } from 'azur-json'
+import { getAllShipsByEnglishName } from 'azur-json'
 console.log(getAllShipsByEnglishName('z23'))
 ```
 <h2>Getting by ID</h2>
@@ -45,6 +44,6 @@ azurJson.ships.getShip('001')
 ```
 <h3>Method: Partial Function Import</h3>
 ```js
-import { getShipByName } from 'azur-json'
+import { getShipById } from 'azur-json'
 console.log(getShipById('001'))
 ```
