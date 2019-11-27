@@ -1,5 +1,15 @@
 <h2>JavaScript Development</h2>
 Welcome to AzurAPI for JavaScript Developers
+<h3>Installation<h3>
+There are 2 ways to install the Library<br>
+NPM:
+```
+npm install azur-json
+```
+Yarn:
+```
+yarn add azur-json
+```
 <h3>Importing Library</h3>
 Our libraries are made to be fully modular in Javascript, so developers are given the choice to do a full import or a partial Import of the library. In general, this is our recommended way of importing our library
 ```js
