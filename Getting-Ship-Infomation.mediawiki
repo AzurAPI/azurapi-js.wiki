@@ -24,18 +24,23 @@ This Table allows you to configure the type of language as a point of reference 
 {| class="wikitable"
 ! Language
 ! Method in JS
+! Alternative JS Method
 |-
 | English
-| getShipsByEnglishName
+| getShipByEnglishName
+| getShipByNameEn
 |-
 | Japanese
-| getShipsByJapaneseName
+| getShipByJapaneseName
+| getShipByNameKr
 |-
 | Chinese
-| getShipsByChineseName
+| getShipByChineseName
+| getShipByNameJp
 |-
 | Korean
-| getShipsByKoreanName
+| getShipByKoreanName
+| getShipByNameCn
 |}
 ```js
 import { getShipsByEnglishName } from 'azur-json'
