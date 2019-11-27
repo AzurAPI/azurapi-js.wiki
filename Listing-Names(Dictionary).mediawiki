@@ -8,6 +8,8 @@ import { getAllShipsById } from 'azur-json'
 <h3>Type: All Names in English
 ```js
 import { getAllShips } from 'azur-json'
+or
+import { getAllShipsByName } from 'azur-json'
 ```
 <h3>Type: All Name in Certain Languages
 {| class="wikitable"
@@ -38,5 +40,6 @@ import { getAllShipsFromFaction } from 'azur-json'
 Alternative Imports
 ```js
 import { getAllShipsFromNationality } from 'azur-json'
+or
 import { getAllShipsFromNation } from 'azur-json'
 ```
