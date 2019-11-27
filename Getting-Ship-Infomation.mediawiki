@@ -38,11 +38,11 @@ import { getAllShipsByEnglishName } from 'azur-json'
 console.log(getAllShipsByEnglishName('z23'))
 ```
 <h2>Getting by ID</h2>
-<h3>Method: Full Function Import</h3>
+<h3>Method: Direct Library Import</h3>
 ```js
 azurJson.ships.getShip('001')
 ```
-<h3>Method: Direct Library Import</h3>
+<h3>Method: Partial Function Import</h3>
 ```js
 import { getShipById } from 'azur-json'
 console.log(getShipById('001'))
