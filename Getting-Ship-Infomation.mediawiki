@@ -1,7 +1,7 @@
 This page summarises the method to collect the ship information.<br>
 We have diversified it to getting by Name, Name in Another Language and By ID
 <h2>Getting by Name</h2>
-<h3>Method: Full Function Import</h3>
+<h3>Method: Direct Library Import</h3>
 ```js
 azurJson.ships.getShip('z23')
 ```
@@ -11,7 +11,7 @@ import { getShipByName } from 'azur-json'
 console.log(getShipByName('z23'))
 ```
 <h2>Getting by Languages</h2>
-<h3>Method: Full Function Import</h3>
+<h3>Method: Direct Library Import</h3>
 ```js
 azurJson.ships.getShip('z23')
 ```
