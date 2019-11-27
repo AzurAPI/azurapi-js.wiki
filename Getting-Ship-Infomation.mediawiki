@@ -26,20 +26,20 @@ This Table allows you to configure the type of language as a point of reference 
 ! Method in JS
 |-
 | English
-| getAllShipsByEnglishName
+| getShipsByEnglishName
 |-
 | Japanese
-| getAllShipsByJapaneseName
+| getShipsByJapaneseName
 |-
 | Chinese
-| getAllShipsByChineseName
+| getShipsByChineseName
 |-
 | Korean
-| getAllShipsByKoreanName
+| getShipsByKoreanName
 |}
 ```js
-import { getAllShipsByEnglishName } from 'azur-json'
-console.log(getAllShipsByEnglishName('z23'))
+import { getShipsByEnglishName } from 'azur-json'
+console.log(getShipsByEnglishName('z23'))
 ```
 <h2>Getting by ID</h2>
 <h3>Method: Direct Library Import</h3>
