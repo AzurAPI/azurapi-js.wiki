@@ -20,7 +20,7 @@ console.log(getShipByName('z23'))
 azurJson.ships.getShip('z23')
 ```
 <h3>Method: Partial Function Import</h3>
-This Table allows you to configure as and when need for you to import the function
+This Table allows you to configure the type of language as a point of reference in name detection
 {| class="wikitable"
 ! Language
 ! Method in JS
