@@ -4,7 +4,7 @@ All Full Direct Library Imports will be assuming that the developers define this
 ```js
 const azurJson = require('azur-json')
 ```
-And of course, anything used in the partial imports can be useds as a full import and vice versa
+And of course, anything used in the partial imports can be used as a full import and vice versa
 <h2>Getting by Name</h2>
 <h3>Type: Multilingual</h3>
 ```js
