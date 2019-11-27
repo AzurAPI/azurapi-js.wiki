@@ -4,22 +4,18 @@ All Full Direct Library Imports will be assuming that the developers define this
 ```js
 const azurJson = require('azur-json')
 ```
+And of course, anything used in the partial imports can be useds as a full import and vice versa
 <h2>Getting by Name</h2>
-<h3>Method: Direct Library Import</h3>
+<h3>Type: Multilingual</h3>
 ```js
 azurJson.ships.getShip('z23')
 ```
-<h3>Method: Partial Function Import</h3>
+or
 ```js
 import { getShipByName } from 'azur-json'
 console.log(getShipByName('z23'))
 ```
-<h2>Getting by Languages</h2>
-<h3>Method: Direct Library Import</h3>
-```js
-azurJson.ships.getShip('z23')
-```
-<h3>Method: Partial Function Import</h3>
+<h3>Type: Single Language</h3>
 This Table allows you to configure the type of language as a point of reference in name detection
 {| class="wikitable"
 ! Language
