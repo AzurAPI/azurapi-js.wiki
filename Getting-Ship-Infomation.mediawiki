@@ -13,8 +13,38 @@ import { getShipByName } from 'azur-json'
 console.log(getShipByName('z23'))
 ```
 <h2>Getting by Languages</h2>
-
+{| class="wikitable"
+! Language
+! Method in JS
+|-
+| English
+| getAllShipsByEnglishName
+|-
+| Japanese
+| getAllShipsByJapaneseName
+|-
+| Chinese
+| getAllShipsByChineseName
+|-
+| Korean
+| getAllShipsByKoreanName
+|}
+<h3>Method: Full Function Import</h3>
+```js
+azurJson.ships.getShip('z23')
+```
+<h3>Method: Partial Function Import</h3>
+```js
+import { getShipByName } from 'azur-json'
+console.log(getAllShipsByEnglishName('z23'))
+```
 <h2>Getting by ID</h2>
-
-<h2>Getting by Faction/Nation</h2>
-
+<h3>Method: Full Function Import</h3>
+```js
+azurJson.ships.getShip('001')
+```
+<h3>Method: Partial Function Import</h3>
+```js
+import { getShipByName } from 'azur-json'
+console.log(getShipById('001'))
+```
