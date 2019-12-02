@@ -12,7 +12,7 @@ azurJson.ships.getShip('z23')
 ```
 or
 ```js
-import { getShipByName } from 'azur-json'
+import { getShipByName } from 'azurapi-js'
 console.log(getShipByName('z23'))
 ```
 <h3>Type: Single Language</h3>
@@ -39,7 +39,7 @@ This Table allows you to configure the type of language as a point of reference 
 | getShipByNameCn
 |}
 ```js
-import { getShipsByEnglishName } from 'azur-json'
+import { getShipsByEnglishName } from 'azurapi-js'
 console.log(getShipsByEnglishName('z23'))
 ```
 <h2>Getting by ID</h2>
@@ -49,6 +49,6 @@ azurJson.ships.getShip('001')
 ```
 <h3>Method: Partial Function Import</h3>
 ```js
-import { getShipById } from 'azur-json'
+import { getShipById } from 'azurapi-js'
 console.log(getShipById('001'))
 ```
