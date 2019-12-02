@@ -2,7 +2,7 @@ This page summarises the method to collect the ship information.<br>
 We have diversified it to getting by Name, Name in Another Language and By ID<br>
 All Full Direct Library Imports will be assuming that the developers define this as follows
 ```js
-const azurJson = require('azur-json')
+const azurJson = require('azurapi-js')
 ```
 And of course, anything used in the partial imports can be used as a full import and vice versa
 <h2>Getting by Name</h2>
