@@ -47,7 +47,7 @@ console.log(getShipsByEnglishName('z23'))
 <h2>Getting by ID</h2>
 <h3>Method: Direct Library Import</h3>
 ```js
-azurJson.ships.getShip('001')
+azurJson.getShip('001')
 ```
 <h3>Method: Partial Function Import</h3>
 ```js
