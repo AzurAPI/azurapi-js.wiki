@@ -1,0 +1,20 @@
+PRs and new contributors are welcome.
+<h2>Supporting the development</h2>
+
+A `src` directory is available for any ES6 development, project is using Babel in order to transpile the scripts in ES5 and save them into the `build` directory.
+The following npm script runs the Babel job 
+
+```bash
+npm run babel
+```
+<h3>Library Test</h3>
+API is carefully tested with Jest. To run tests, call the following npm script :
+
+```bash
+npm run test
+```
+
+<h2>Contributions</h2>
+<h3>Bug Reports & Feature Requests</h3>
+
+Please use the [https://github.com/AzurAPI/azurapi-js/issues Issue Tab] to report any bugs or file feature requests.
