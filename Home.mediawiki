@@ -4,7 +4,7 @@ Welcome to AzurAPI for JavaScript Developers
 There are 2 ways to install the Library<br>
 NPM:
 ```
-npm install azur-json
+npm install @azurapi/azurapi
 ```
 Yarn:
 ```
