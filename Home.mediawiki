@@ -8,7 +8,7 @@ npm install @azurapi/azurapi
 ```
 Yarn:
 ```
-yarn add azur-json
+yarn add @azurapi/azurapi
 ```
 <h3>Importing Library</h3>
 Our libraries are made to be fully modular in Javascript, so developers are given the choice to do a full import or a partial Import of the library. In general, this is our recommended way of importing our library
