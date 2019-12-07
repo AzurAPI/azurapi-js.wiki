@@ -2,18 +2,18 @@ This page summarises the method to collect the ship information.<br>
 We have diversified it to getting by Name, Name in Another Language and By ID<br>
 All Full Direct Library Imports will be assuming that the developers define this as follows
 ```js
-const azurJson = require('azurapi-js')
+const azurlane = require('@azurapi/azurapi')
 ```
 And of course, anything used in the partial imports can be used as a full import and vice versa
 <h2>Getting by Name</h2>
 <h3>Type: Multilingual</h3>
 ```js
-azurJson.getShip('z23')
+azurlane.getShip('z23')
 ```
 or
 ```js
-import { getShipByName } from 'azurapi-js' //ES6
-//const { getShipByName } = require('azurapi-js') ES5
+import { getShipByName } from '@azurapi/azurapi' //ES6
+//const { getShipByName } = require('@azurapi/azurapi') ES5
 console.log(getShipByName('z23'))
 ```
 <h3>Type: Single Language</h3>
@@ -40,18 +40,18 @@ This Table allows you to configure the type of language as a point of reference 
 | getShipByNameCn
 |}
 ```js
-import { getShipsByEnglishName } from 'azurapi-js' //ES6
-//const { getShipsByEnglishName } = require('azurapi-js') ES5
+import { getShipsByEnglishName } from '@azurapi/azurapi' //ES6
+//const { getShipsByEnglishName } = require('@azurapi/azurapi') ES5
 console.log(getShipsByEnglishName('z23'))
 ```
 <h2>Getting by ID</h2>
 <h3>Method: Direct Library Import</h3>
 ```js
-azurJson.getShip('001')
+azurlane.getShip('001')
 ```
 <h3>Method: Partial Function Import</h3>
 ```js
-import { getShipById } from 'azurapi-js' //ES6
-//const { getShipById } = require('azurapi-js') ES5
+import { getShipById } from '@azurapi/azurapi' //ES6
+//const { getShipById } = require('@azurapi/azurapi') ES5
 console.log(getShipById('001'))
 ```
