@@ -2,14 +2,14 @@ The Library has an inbuilt dictionary function to list down all the names accord
 The method of calling is as follows
 <h2>By ID</h2>
 ```js
-import { getAllShipsById } from 'azur-json'
+import { getAllShipsById } from '@azurapi/azurapi'
 ```
 <h2>By Name</h2>
 <h3>Type: All Names in English
 ```js
-import { getAllShips } from 'azur-json'
+import { getAllShips } from '@azurapi/azurapi'
 or
-import { getAllShipsByName } from 'azur-json'
+import { getAllShipsByName } from '@azurapi/azurapi'
 ```
 <h3>Type: All Name in Certain Languages
 {| class="wikitable"
@@ -29,17 +29,17 @@ import { getAllShipsByName } from 'azur-json'
 | getAllShipsByKoreanName
 |}
 ```js
-import { getAllShipsByEnglishName } from 'azur-json'
+import { getAllShipsByEnglishName } from '@azurapi/azurapi'
 ```
 
 <h2>By Nationality</h2>
 
 ```js
-import { getAllShipsFromFaction } from 'azur-json'
+import { getAllShipsFromFaction } from '@azurapi/azurapi'
 ```
 Alternative Imports
 ```js
-import { getAllShipsFromNationality } from 'azur-json'
+import { getAllShipsFromNationality } from '@azurapi/azurapi'
 or
-import { getAllShipsFromNation } from 'azur-json'
+import { getAllShipsFromNation } from '@azurapi/azurapi'
 ```
