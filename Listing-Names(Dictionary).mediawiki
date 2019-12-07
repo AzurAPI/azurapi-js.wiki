@@ -2,14 +2,17 @@ The Library has an inbuilt dictionary function to list down all the names accord
 The method of calling is as follows
 <h2>By ID</h2>
 ```js
-import { getAllShipsById } from '@azurapi/azurapi'
+import { getAllShipsById } from '@azurapi/azurapi'//ES6
+// const { getAllShipsById } = require('@azurapi/azurapi') ES5
 ```
 <h2>By Name</h2>
 <h3>Type: All Names in English
 ```js
-import { getAllShips } from '@azurapi/azurapi'
+import { getAllShips } from '@azurapi/azurapi'//ES6
+// const { getAllShips } = require('@azurapi/azurapi') ES5
 or
-import { getAllShipsByName } from '@azurapi/azurapi'
+import { getAllShipsByName } from '@azurapi/azurapi'//ES6
+// const { getAllShipsByName } = require('@azurapi/azurapi') ES5
 ```
 <h3>Type: All Name in Certain Languages
 {| class="wikitable"
@@ -29,17 +32,21 @@ import { getAllShipsByName } from '@azurapi/azurapi'
 | getAllShipsByKoreanName
 |}
 ```js
-import { getAllShipsByEnglishName } from '@azurapi/azurapi'
+import { getAllShipsByEnglishName } from '@azurapi/azurapi'//ES6
+// const { getAllShipsByEnglishName } = require('@azurapi/azurapi') ES5
 ```
 
 <h2>By Nationality</h2>
 
 ```js
-import { getAllShipsFromFaction } from '@azurapi/azurapi'
+import { getAllShipsFromFaction } from '@azurapi/azurapi'//ES6
+// const { getAllShipsFromFaction } = require('@azurapi/azurapi') ES5
 ```
 Alternative Imports
 ```js
-import { getAllShipsFromNationality } from '@azurapi/azurapi'
+import { getAllShipsFromNationality } from '@azurapi/azurapi'//ES6
+// const { getAllShipsFromNationality } = require('@azurapi/azurapi') ES5
 or
-import { getAllShipsFromNation } from '@azurapi/azurapi'
+import { getAllShipsFromNation } from '@azurapi/azurapi'//ES6
+// const { getAllShipsFromNation } = require('@azurapi/azurapi') ES5
 ```
