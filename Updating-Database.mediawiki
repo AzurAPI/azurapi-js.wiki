@@ -1,0 +1,14 @@
+There's only two ways to update the json on node-module
+Please note that you may have to reload the cache of your bot order to refresh the data
+
+<h2>Method: In-Built Function</h2>
+```js
+const updateShipsData = require("@azurapi/azurapi")
+updateShipsData()
+```
+<h2>Method: Manually downloading the data</h2>
+Download the file from here: https://github.com/AzurAPI/azurapi-js-setup/blob/master/ships.json
+and paste it in your bot's node modules folder under
+```
+@azurapi\azurapi\lib
+```
