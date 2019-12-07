@@ -1,5 +1,5 @@
 This section provides an example of the results u may get for calling the library
-<h2>Ship related information</h2>
+<h2>Ship Related Information</h2>
 this section contains the information of what do you expect for a ship information result
 ```json
 "ID Number Goes Here": {
