@@ -1,7 +1,7 @@
 There's only two ways to update the json on node-module
 Please note that you may have to reload the cache of your bot in order to refresh the data
 
-<h2>Method: In-Built Function</h2>
+<h2>Method: Built-In Function</h2>
 ```js
 const updateShipsData = require("@azurapi/azurapi")
 updateShipsData()
