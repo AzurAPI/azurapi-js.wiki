@@ -6,6 +6,7 @@ this section contains the information of what do you expect for a ship informati
 		"wikiUrl": "URL",
 		"id": "ID Number Goes Here",
 		"names": {
+			"code": "Full Name IRL",
 			"en": "English Name",
 			"cn": "Chinese Name",
 			"jp": "Japanese Name in Kanji",
