@@ -39,6 +39,15 @@ this section contains the information of what do you expect for a ship informati
 				"Anti-submarine warfare": "Number in String"
 			}
 		},
+		construction: {
+		    constructionTime: 'HH:MM:SS',
+		    availableIn: {
+		     light: <false, true or a Note>,
+ 		     heavy: <false, true or a Note>,
+ 		     aviation: <false, true or a Note>,
+ 		     limited: <false, true or a Note>',
+ 		     exchange: <false, true or a Note>
+  		}
 		"misc": {
 			"artist": "Name",
 			"web": {
@@ -49,9 +58,16 @@ this section contains the information of what do you expect for a ship informati
 				"name": "Name of Artist in Pixiv",
 				"url": "Url Link"
 			},
-			"twitter": "Name of Artist in twitter",
-			"voice": "Name of voice actor"
+			"twitter": {
+				"name": "Name of Artist in Twitter",
+				"url": "Url Link"
+			},
+			"voice": {
+				"name": "Name of VA",
+				"url": "Url Link"
+			},
 		},
+		"gallery": TBC
 		"skins": [
 			{
 				"name": "Skin Name",
