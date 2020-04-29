@@ -1,5 +1,7 @@
 <h2>JavaScript Development</h2>
 Welcome to AzurAPI for JavaScript Developers
+
+We will be depreciating the wiki in favour of a centralised Documentation page located here https://azurapi.github.io/
 <h3>Installation<h3>
 There are 2 ways to install the Library<br>
 NPM:
